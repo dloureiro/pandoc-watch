@@ -27,7 +27,10 @@ def which(program):
             exe_file = os.path.join(path, program)
             if is_exe(exe_file):
                 return exe_file
-
+            else:
+                exe_file += '.exe'
+                if is_exe(exe_file):
+                    return exe_file
     return None
 
 class Singleton:
